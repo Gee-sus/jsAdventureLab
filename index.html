@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project 01 - Buttons & Alerts</title>
+    
+    <link rel="stylesheet" href="styles.css" />
+    <script src="tinyJsPro.js" defer></script>
+
+  </head>
+<body>
+    <main class="container">
+      <h1>01 - Buttons and Alerts</h1>
+      <p>click a button to see which handler run.</p>
+    
+      <div class="buttons">
+        <button id="classicBtn" type="button"> Classic Function Button</button>
+        <button id="arrowBtn" type="button"> Arrow Function Button</button>
+      </div>
+
+      <div id="result" aria-live="polite">
+
+      </div>
+
+      <h1>02 - Guess The Number </h1>
+      <h4>Topic: Math object, if/else, string methods(trim), while loop (in prompt mode), logical operators</h4>
+      <p>i'm thinking of number between 1 and 100</p>
+      <div class="row">
+        <input id="guessInput" type="number" min="1" max="100" placeholder="Enter your guess...">
+        <button id="guessBtn" type="button">Guess</button>
+        <button id="resetBtn" type="button">Reset</button>
+        <button id="promptBtn" type="button" title="Uses a while loop with prompt()">Prompt Mode</button>
+      </div>
+      
+      <div class="game-info">
+        <div id="status"></div>
+        <div id="attempts"></div>
+      </div>
+
+      <h1> 03 - Temperature Converter</h1>
+      <h4>Topic: functions, if statements, number parsing, chain methods (value.trim(), parseFloat)</h4>
+      <p>Convert between celsius and Fahrenheit</p>
+      <div class = "row">
+        <input id="tempInput" type="number" placeholder="Enter temp..">
+        <select id="conversionType">
+          <option value="cToF">Celsius → Fahrenheit</option>
+          <option value="fToC">Fahrenheit → Celsius</option>
+        </select>
+        <button id="convertBtn" type="button">Convert</button>
+
+      </div>
+      <div id="tempResult"></div>
+
+      <div class="stopWatchheading">
+        <h1>04 - Stop-watch</h1>
+        <h4>Topics: callback(setInterval, clearInterval), logical operators, start vars</h4>
+        <p>Start/Stop/Reset timer that updates DOM every tick.</p>
+      </div>
+
+    </main>
+
+
+
+</body>
+</html>
